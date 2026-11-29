@@ -249,5 +249,7 @@ Staff: sugarhouse and farm-shop records."],
                 ]
             );
         }
+
+        $this->call(BusinessOpsSeeder::class);
     }
 }
